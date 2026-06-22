@@ -1,0 +1,6 @@
+# Binários
+/csvjson
+*.exe
+
+# Cobertura
+*.out
